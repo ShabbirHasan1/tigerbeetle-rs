@@ -15,10 +15,10 @@ use syn::{parse_quote, visit::Visit, visit_mut::VisitMut};
 /// Version of the used [TigerBeetle] release.
 ///
 /// [TigerBeetle]: https://github.com/tigerbeetle/tigerbeetle
-const TIGERBEETLE_RELEASE: &str = "0.16.61";
+const TIGERBEETLE_RELEASE: &str = "0.16.68";
 
 /// Commit hash of the [`TIGERBEETLE_RELEASE`].
-const TIGERBEETLE_COMMIT: &str = "144dbd32ba66b5a229b380e69f0f4900441686d1";
+const TIGERBEETLE_COMMIT: &str = "ebc92640850dbd315edd965f8c3f18a750dd79b7";
 
 fn target_to_lib_dir(target: &str) -> Option<&'static str> {
     match target {
